@@ -1,0 +1,40 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"bs-groupmanager-desc": "ورتکار گروہ تے انہاں دے حقوق شامل کرݨ، تدوین کرݨ تے مٹاوݨ واسطے انتظامی انٹرفیس",
+	"bs-groupmanager-grpexists": "گروپ پہلے توں موجود ہے۔",
+	"bs-groupmanager-grpempty": "گروپ ناں خالی کائنی تھی سڳدا۔",
+	"bs-groupmanager-grpadded": "گروپ رلایا ڳئے۔",
+	"bs-groupmanager-grpedited": "گروپ سودھیا ڳئے۔",
+	"bs-groupmanager-grpremoved": "گروپ ہٹایا ڳئے۔",
+	"bs-groupmanager-label": "گروپ مینیجر",
+	"bs-groupmanager-text": "گروپ",
+	"bs-groupmanager-invalid-name-length": "گروپ ناں 255 اکھراں توں لمبا کائنی تھی سڳدا۔",
+	"bs-groupmanager-invalid-name-numeric": "گروپ ناں وچ گھٹ توں گھٹ ہک اکھر ہووݨا چاہیدے۔",
+	"bs-groupmanager-headergroup": "گروپ",
+	"bs-groupmanager-tipremove": "{{PLURAL:$1|گروپ}} ہٹاؤ",
+	"bs-groupmanager-titlenewgroup": "نواں گروپ",
+	"bs-groupmanager-titleeditgroup": "گروپ سودھو",
+	"bs-groupmanager-removegroup": "کیا تساں سچ مچ {{PLURAL:$1|ایہ گروپ}} ہٹاوݨا چاہندے ہو؟",
+	"bs-groupmanager-removegroup-message-success": "ہیٹھ ݙتا {{PLURAL:$1|گروپ مٹایا ڳئے|گروپ مٹائے ڳئے}}: $2",
+	"bs-groupmanager-removegroup-message-failure": "ہیٹھ ݙتا {{PLURAL:$1|گروپ کائنی مٹایا ونڄ سڳا|گروپ کائنی مٹائے ونڄ سڳے}}: $2",
+	"bs-groupmanager-removegroup-message-unknown": "اݨ ڄاتل غلطی تھی ڳئی ہے، مہربانی کر تے ولا کوشش کرو۔",
+	"bs-groupmanager-lablename": "گروپ ناں:",
+	"bs-groupmanager-msgnoteditable": "ایہ نظام گروپ ہے تے ایندا ناں کائنی بدلیا ونڄ سڳدا۔",
+	"bs-groupmanager-msgnotremovable": "ایہ نظام گروپ ہے تے ایہ کائنی ہٹایا ونڄ سڳدا۔",
+	"bs-groupmanager-write-config-file-error": "فائل $1 کائنی بݨائی یا محفوظ کیتی ونڄ سڳی۔",
+	"log-name-bs-group-manager": "گروہ منتظم لاگ",
+	"log-description-bs-group-manager": "ایہ ورتکار گروہاں تے تبدیلیاں دا ہک لاگ ہے۔",
+	"log-show-hide-bs-group-manager": "$1 گروہ منتظم لاگ",
+	"logeventslist-bs-group-manager-log": "گروہ منتظم لاگ",
+	"logentry-bs-group-manager-create": "$1 گروہ $4 {{GENDER:$2|بݨایا}}",
+	"logentry-bs-group-manager-modify": "$1 گروہ $4 دا ناں $5 {{GENDER:$2|رکھیا}}",
+	"logentry-bs-group-manager-remove": "$1 گروہ $4 {{GENDER:$2|ہٹایا}}",
+	"apihelp-bs-groupmanager-summary": "ایکسٹینشن GroupManager کیتے کم ݙیندی ہے۔",
+	"action-groupmanager-viewspecialpage": "خاص صفحہ \"{{int:bs-groupmanager-label}}\" ݙیکھو",
+	"groupmanager": "گروپ منتظم",
+	"right-groupmanager-viewspecialpage": "خاص صفحے [[Special:GroupManager]] تئیں رسائی"
+}
